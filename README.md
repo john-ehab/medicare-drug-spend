@@ -43,3 +43,7 @@ make all
 ## Provenance
 
 All code written for this project, with the declared dependencies as the only third-party code. The data is named and licensed above and never redistributed.
+
+## Licence
+
+The code in this repository is MIT licensed, copyright John Ehab. See `LICENSE`. That covers my code only: the dataset keeps the licence described above, and the figures and tables in `outputs/` are derived from it.
