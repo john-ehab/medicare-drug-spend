@@ -1,0 +1,10 @@
+{
+  "total_cost": 275803243232.30945,
+  "claims": 1616932462.0,
+  "fills": 2949249174.1000066,
+  "drugs": 3607.0,
+  "cost_per_claim": 170.57190062914913,
+  "cost_per_fill": 93.51642636857689,
+  "generic_named_cost_share": 0.11944438695872026,
+  "opioid_cost_share": 0.008734247230954251
+}
